@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cyber Safety Tips</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <meta name="description" content="Actionable cyber safety tips for passwords, phishing, Wi-Fi, and devices." />
+</head>
+<body>
+  <style>
+    /* General page style */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f0f7ff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: #004080;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Navigation */
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+
+/* Tips section */
+section {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  color: #004080;
+  margin-bottom: 20px;
+}
+
+/* Tips list */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  background: white;
+  margin: 10px 0;
+  padding: 15px;
+  border-left: 6px solid #004080;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #004080;
+  color: white;
+  padding: 15px;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+}
+  </style>
+  
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">Cyber<span>Safe</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="menu" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a class="active" href="tips.html">Tips</a>
+        <a href="resources.html">Resources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Best Practices</h1>
+
+    <section class="card">
+      <h2>Passwords & MFA</h2>
+      <ul class="checklist">
+        <li>Use at least 12–16 characters; passphrases are great (e.g., four random words).</li>
+        <li>Never reuse passwords across important accounts.</li>
+        <li>Turn on 2-Step Verification (MFA) everywhere possible.</li>
+        <li>Use a reputable password manager to generate and store passwords.</li>
+      </ul>
+      <label class="pw-label">Try a passphrase idea
+        <input id="pwInput" type="text" placeholder="type 4 random words…" />
+      </label>
+      <div class="meter">
+        <div id="pwMeter" class="meter-bar" aria-hidden="true"></div>
+      </div>
+      <p class="muted" id="pwHint">Strength: —</p>
+    </section>
+
+    <section class="card">
+      <h2>Phishing Defense</h2>
+      <ul class="checklist">
+        <li>Verify the sender and domain; beware look-alikes.</li>
+        <li>Hover on links to preview the real URL before clicking.</li>
+        <li>Do not share OTPs, PINs, or passwords. Legit services never ask.</li>
+        <li>When unsure, contact the company via official website/app.</li>
+      </ul>
+    </section>
+
+    <section class="card grid-2">
+      <div>
+        <h2>Device Hygiene</h2>
+        <ul class="checklist">
+          <li>Keep OS, apps, and antivirus up to date.</li>
+          <li>Install apps only from official stores.</li>
+          <li>Back up your data regularly (cloud + offline).</li>
+          <li>Use screen lock and auto-lock on all devices.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Wi-Fi & Browsing</h2>
+        <ul class="checklist">
+          <li>Avoid sensitive logins on public Wi-Fi; use a hotspot or VPN.</li>
+          <li>Check for HTTPS and valid certificates.</li>
+          <li>Disable auto-connect to unknown networks.</li>
+          <li>Clear cookies and review site permissions periodically.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="callout">
+      <h2>Golden Rule</h2>
+      <p><strong>Pause before you click.</strong> If it feels urgent or “too good to be true,” verify through a trusted channel first.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© <span id="year"></span> CyberSafe</p>
+      <a class="small" href="resources.html#reporting">Report a scam</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

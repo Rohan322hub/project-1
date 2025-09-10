@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cyber Safety Resources</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <meta name="description" content="Where to report cybercrime and useful tools for staying safe online." />
+</head>
+<body>
+  <style>
+    /* General Page Style */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9fcff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: #006666;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Navigation */
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffcc00;
+}
+
+/* Section Layout */
+section {
+  padding: 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  color: #006666;
+  margin-bottom: 20px;
+}
+
+/* Resource Cards */
+.resource-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.resource-card {
+  background: white;
+  padding: 20px;
+  border-left: 6px solid #006666;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.resource-card:hover {
+  transform: translateY(-5px);
+}
+
+.resource-card h3 {
+  margin-top: 0;
+  color: #004d4d;
+}
+
+.resource-card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #006666;
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.resource-card a:hover {
+  color: #ff6600;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #006666;
+  color: white;
+  padding: 15px;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+}
+  </style>
+  
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">Cyber<span>Safe</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="menu" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="tips.html">Tips</a>
+        <a class="active" href="resources.html">Resources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Resources</h1>
+
+    <section id="reporting" class="card">
+      <h2>Report Cybercrime</h2>
+      <p>If you suspect fraud or harassment, save evidence (screenshots, emails, phone numbers) and report quickly.</p>
+      <ul class="links">
+        <li><a href="https://cybercrime.gov.in/" target="_blank" rel="noopener">India: National Cyber Crime Reporting Portal</a></li>
+        <li><a href="https://www.rbi.org.in/Scripts/Complaints.aspx" target="_blank" rel="noopener">RBI: Banking Fraud Complaints</a></li>
+        <li><a href="https://www.consumercomplaints.in/" target="_blank" rel="noopener">Consumer Complaints (general)</a></li>
+      </ul>
+      <p class="muted">For immediate danger or extortion, contact local police/112.</p>
+    </section>
+
+    <section class="card grid-2">
+      <div>
+        <h2>Free Tools</h2>
+        <ul class="checklist">
+          <li>Use built-in password managers (Android, iOS, Chrome, Firefox).</li>
+          <li>Enable device-find features (Find My Device / Find My iPhone).</li>
+          <li>Turn on automatic updates for OS and apps.</li>
+          <li>Use cloud backups (Google Drive, iCloud, OneDrive).</li>
+        </ul>
+      </div>
+      <div>
+        <h2>If You’re Compromised</h2>
+        <ol class="steps">
+          <li>Disconnect from the internet; change passwords on a safe device.</li>
+          <li>Enable MFA; revoke unknown sessions/devices.</li>
+          <li>Run a full antivirus scan and update OS.</li>
+          <li>Inform bank/provider; place holds/alerts if needed.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="faq card">
+      <h2>Quick FAQs</h2>
+      <details>
+        <summary>Is it safe to share OTP with support?</summary>
+        <p>No. Never share OTPs, PINs, or passwords with anyone.</p>
+      </details>
+      <details>
+        <summary>Are shortened links dangerous?</summary>
+        <p>They can hide the real destination. Use a link expander or open in a sandboxed browser.</p>
+      </details>
+      <details>
+        <summary>What if a friend’s account sends me weird links?</summary>
+        <p>Assume compromise. Verify via a different channel before clicking.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© <span id="year"></span> CyberSafe</p>
+      <a class="small" href="#reporting">Back to reporting</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
